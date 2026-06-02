@@ -1,0 +1,9 @@
+thema,kategorie,spanne_min,spanne_max,einheit,waehrung,stand,detail_quelle
+Photovoltaik-Anlage,Energie,1300,1800,pro kWp schluesselfertig,EUR,2026,https://kosten-preise-ratgeber.de/kosten/photovoltaik-kosten.html
+Fassadendaemmung WDVS,Sanierung,100,250,pro m2 Fassade,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fassadendaemmung-kosten.html
+Badezimmer renovieren,Renovierung,6000,25000,komplett,EUR,2026,https://kosten-preise-ratgeber.de/kosten/badezimmer-renovieren.html
+Kueche einbauen,Renovierung,5000,20000,inkl Geraete und Montage,EUR,2026,https://kosten-preise-ratgeber.de/kosten/kueche-einbauen.html
+Terrasse bauen,Garten,50,200,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/terrasse-bauen.html
+Pool bauen eingelassen,Garten,15000,50000,je nach Bauart,EUR,2026,https://kosten-preise-ratgeber.de/kosten/pool-bauen.html
+KfW-Foerderung Sanierung,Foerderung,0,70,Prozent Zuschuss oder Kredit,PCT,2026,https://kosten-preise-ratgeber.de/kosten/kfw-foerderung-2026.html
+Stromanbieter Arbeitspreis,Energie,25,40,ct pro kWh,EUR_CT,2026,https://kosten-preise-ratgeber.de/kosten/stromanbieter-vergleich.html
