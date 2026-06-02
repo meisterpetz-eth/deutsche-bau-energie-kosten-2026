@@ -1,9 +1,74 @@
-thema,kategorie,spanne_min,spanne_max,einheit,waehrung,stand,detail_quelle
-Photovoltaik-Anlage,Energie,1300,1800,pro kWp schluesselfertig,EUR,2026,https://kosten-preise-ratgeber.de/kosten/photovoltaik-kosten.html
-Fassadendaemmung WDVS,Sanierung,100,250,pro m2 Fassade,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fassadendaemmung-kosten.html
-Badezimmer renovieren,Renovierung,6000,25000,komplett,EUR,2026,https://kosten-preise-ratgeber.de/kosten/badezimmer-renovieren.html
-Kueche einbauen,Renovierung,5000,20000,inkl Geraete und Montage,EUR,2026,https://kosten-preise-ratgeber.de/kosten/kueche-einbauen.html
-Terrasse bauen,Garten,50,200,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/terrasse-bauen.html
-Pool bauen eingelassen,Garten,15000,50000,je nach Bauart,EUR,2026,https://kosten-preise-ratgeber.de/kosten/pool-bauen.html
-KfW-Foerderung Sanierung,Foerderung,0,70,Prozent Zuschuss oder Kredit,PCT,2026,https://kosten-preise-ratgeber.de/kosten/kfw-foerderung-2026.html
-Stromanbieter Arbeitspreis,Energie,25,40,ct pro kWh,EUR_CT,2026,https://kosten-preise-ratgeber.de/kosten/stromanbieter-vergleich.html
+thema,kategorie,spanne_min,spanne_max,einheit,waehrung,stand,detail_url
+Photovoltaik-Anlage,Energie & Heizung,1300,1800,pro kWp schluesselfertig,EUR,2026,https://kosten-preise-ratgeber.de/kosten/photovoltaik-kosten.html
+Balkonkraftwerk,Energie & Heizung,350,900,Komplettset,EUR,2026,https://kosten-preise-ratgeber.de/kosten/balkonkraftwerk-kosten.html
+Solarthermie,Energie & Heizung,4000,10000,Anlage,EUR,2026,https://kosten-preise-ratgeber.de/kosten/solarthermie-kosten.html
+Waermepumpe einbauen,Energie & Heizung,15000,40000,inkl Erschliessung,EUR,2026,https://kosten-preise-ratgeber.de/kosten/waermepumpe-einbauen.html
+Heizung erneuern,Energie & Heizung,8000,30000,je nach System,EUR,2026,https://kosten-preise-ratgeber.de/kosten/heizung-erneuern.html
+Klimaanlage einbauen,Energie & Heizung,2000,8000,Split-Geraet,EUR,2026,https://kosten-preise-ratgeber.de/kosten/klimaanlage-einbauen-kosten.html
+Fussbodenheizung nachruesten,Energie & Heizung,40,110,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fussbodenheizung-nachruesten-kosten.html
+Hydraulischer Abgleich,Energie & Heizung,300,1300,Einfamilienhaus,EUR,2026,https://kosten-preise-ratgeber.de/kosten/hydraulischer-abgleich-kosten.html
+Dachdaemmung,Energie & Heizung,50,200,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/dachdaemmung-kosten.html
+Fassadendaemmung WDVS,Energie & Heizung,100,250,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fassadendaemmung-kosten.html
+Kellerdaemmung,Energie & Heizung,30,90,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/kellerdaemmung-kosten.html
+Energieberater,Energie & Heizung,500,2500,Vor-Ort inkl iSFP,EUR,2026,https://kosten-preise-ratgeber.de/kosten/energieberater-kosten.html
+KfW-Foerderung Sanierung,Energie & Heizung,0,70,Prozent Zuschuss oder Kredit,PCT,2026,https://kosten-preise-ratgeber.de/kosten/kfw-foerderung-2026.html
+Badezimmer renovieren,Renovierung & Bau,6000,25000,komplett,EUR,2026,https://kosten-preise-ratgeber.de/kosten/badezimmer-renovieren.html
+Kueche einbauen,Renovierung & Bau,5000,20000,inkl Geraete und Montage,EUR,2026,https://kosten-preise-ratgeber.de/kosten/kueche-einbauen.html
+Sanitaerinstallation,Renovierung & Bau,3000,12000,Bad neu,EUR,2026,https://kosten-preise-ratgeber.de/kosten/sanitaerinstallation-kosten.html
+Rohre sanieren,Renovierung & Bau,1500,8000,je nach Verfahren,EUR,2026,https://kosten-preise-ratgeber.de/kosten/rohre-sanieren.html
+Fliesenleger,Renovierung & Bau,30,100,pro m2 Arbeitslohn,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fliesenleger-kosten.html
+Bodenbelag verlegen,Renovierung & Bau,20,100,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/bodenbelag-verlegen.html
+Estrich verlegen,Renovierung & Bau,15,60,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/estrich-verlegen.html
+Maler streichen,Renovierung & Bau,8,25,pro m2 Wandflaeche,EUR,2026,https://kosten-preise-ratgeber.de/kosten/maler-streichen.html
+Fassade streichen,Renovierung & Bau,30,80,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fassade-streichen.html
+Fenster austauschen,Renovierung & Bau,400,1500,pro Fenster,EUR,2026,https://kosten-preise-ratgeber.de/kosten/fenster-austauschen.html
+Dach sanieren,Renovierung & Bau,150,400,pro m2 Dachflaeche,EUR,2026,https://kosten-preise-ratgeber.de/kosten/dach-sanieren.html
+Dachfenster einbauen,Renovierung & Bau,800,2500,pro Fenster,EUR,2026,https://kosten-preise-ratgeber.de/kosten/dachfenster-einbauen.html
+Dachrinne sanieren,Renovierung & Bau,40,120,pro lfm,EUR,2026,https://kosten-preise-ratgeber.de/kosten/dachrinne-sanieren.html
+Keller abdichten,Renovierung & Bau,80,450,pro m2 aussen,EUR,2026,https://kosten-preise-ratgeber.de/kosten/keller-abdichten.html
+Schimmelsanierung,Renovierung & Bau,500,5000,je nach Befall,EUR,2026,https://kosten-preise-ratgeber.de/kosten/schimmelsanierung-kosten.html
+Treppenhaus renovieren,Renovierung & Bau,1500,8000,komplett,EUR,2026,https://kosten-preise-ratgeber.de/kosten/treppenhaus-renovieren.html
+Elektroinstallation Neubau,Renovierung & Bau,80,180,pro m2 Wohnflaeche,EUR,2026,https://kosten-preise-ratgeber.de/kosten/elektroinstallation-neubau-kosten.html
+Wintergarten bauen,Renovierung & Bau,10000,50000,je nach Ausfuehrung,EUR,2026,https://kosten-preise-ratgeber.de/kosten/wintergarten-bauen.html
+Elektriker Stundensatz,Handwerker & Installation,40,90,pro Stunde,EUR,2026,https://kosten-preise-ratgeber.de/kosten/elektriker-kosten.html
+Sicherungskasten erneuern,Handwerker & Installation,800,2500,komplett,EUR,2026,https://kosten-preise-ratgeber.de/kosten/sicherungskasten-erneuern-kosten.html
+Steckdose setzen,Handwerker & Installation,50,150,pro Stueck,EUR,2026,https://kosten-preise-ratgeber.de/kosten/steckdose-setzen-kosten.html
+Terrasse bauen,Garten & Aussen,50,200,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/terrasse-bauen.html
+Pool bauen eingelassen,Garten & Aussen,15000,50000,je nach Bauart,EUR,2026,https://kosten-preise-ratgeber.de/kosten/pool-bauen.html
+Garten anlegen,Garten & Aussen,30,150,pro m2,EUR,2026,https://kosten-preise-ratgeber.de/kosten/garten-anlegen.html
+Gartenhaus bauen,Garten & Aussen,1000,8000,je nach Groesse,EUR,2026,https://kosten-preise-ratgeber.de/kosten/gartenhaus-bauen.html
+Carport bauen,Garten & Aussen,1500,8000,je nach Groesse,EUR,2026,https://kosten-preise-ratgeber.de/kosten/carport-bauen.html
+Smart Home Komplett,Smart Home & Sicherheit,1000,15000,je nach Ausbau,EUR,2026,https://kosten-preise-ratgeber.de/kosten/smart-home-kosten.html
+Smart Licht,Smart Home & Sicherheit,20,80,pro Leuchtmittel,EUR,2026,https://kosten-preise-ratgeber.de/kosten/smart-licht-kosten.html
+Smart Thermostat,Smart Home & Sicherheit,50,250,pro Thermostat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/smart-thermostat-kosten.html
+Matter Thread Geraete,Smart Home & Sicherheit,20,250,pro Geraet,EUR,2026,https://kosten-preise-ratgeber.de/kosten/matter-thread-kosten.html
+Video-Tuerklingel,Smart Home & Sicherheit,80,350,pro Geraet,EUR,2026,https://kosten-preise-ratgeber.de/kosten/video-doorbell-kosten.html
+Alarmanlage,Smart Home & Sicherheit,800,5000,komplett,EUR,2026,https://kosten-preise-ratgeber.de/kosten/alarmanlage-kosten.html
+Einbruchschutz,Smart Home & Sicherheit,500,5000,je nach Massnahme,EUR,2026,https://kosten-preise-ratgeber.de/kosten/einbruchschutz-kosten.html
+Hausrat-Versicherung,Versicherung & Finanzen,50,300,pro Jahr,EUR,2026,https://kosten-preise-ratgeber.de/kosten/hausrat-versicherung-kosten.html
+Wohngebaeude-Versicherung,Versicherung & Finanzen,200,800,pro Jahr,EUR,2026,https://kosten-preise-ratgeber.de/kosten/wohngebaeude-versicherung-kosten.html
+Photovoltaik-Versicherung,Versicherung & Finanzen,60,200,pro Jahr,EUR,2026,https://kosten-preise-ratgeber.de/kosten/photovoltaik-versicherung-kosten.html
+Kreditkarte Jahresgebuehr,Versicherung & Finanzen,0,150,pro Jahr,EUR,2026,https://kosten-preise-ratgeber.de/kosten/kreditkarten-vergleich.html
+Stromanbieter Arbeitspreis,Tarife & Vertraege,25,40,ct pro kWh,EUR_CT,2026,https://kosten-preise-ratgeber.de/kosten/stromanbieter-vergleich.html
+Gasanbieter Arbeitspreis,Tarife & Vertraege,8,14,ct pro kWh,EUR_CT,2026,https://kosten-preise-ratgeber.de/kosten/gasanbieter-vergleich.html
+Internet-Tarif,Tarife & Vertraege,20,60,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/internet-tarif-vergleich.html
+Mobilfunk-Tarif,Tarife & Vertraege,5,40,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/mobilfunk-tarif-vergleich.html
+Umzug,Umzug,500,4000,je nach Entfernung und Volumen,EUR,2026,https://kosten-preise-ratgeber.de/kosten/umzug-kosten.html
+ChatGPT Abo,KI & Software,0,229,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/chatgpt-kosten.html
+Claude Pro,KI & Software,18,110,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/claude-pro-kosten.html
+Claude Pro vs Claude Code,KI & Software,18,110,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/claude-pro-vs-claude-code-kosten-2026.html
+Claude vs ChatGPT,KI & Software,0,229,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/claude-vs-chatgpt-kosten.html
+Gemini Advanced,KI & Software,0,22,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/gemini-advanced-preise.html
+Microsoft Copilot,KI & Software,22,32,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/microsoft-copilot-kosten.html
+GitHub Copilot,KI & Software,10,39,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/github-copilot-kosten.html
+Perplexity,KI & Software,0,20,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/perplexity-kosten.html
+Notion AI,KI & Software,8,12,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/notion-ai-kosten.html
+Midjourney,KI & Software,10,120,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/midjourney-kosten.html
+Suno AI,KI & Software,8,30,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/suno-ai-kosten.html
+ElevenLabs,KI & Software,5,330,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/elevenlabs-kosten.html
+Runway ML,KI & Software,12,95,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/runway-ml-kosten.html
+OpenAI API,KI & Software,0.15,15,pro Mio Tokens,EUR,2026,https://kosten-preise-ratgeber.de/kosten/openai-api-kosten-rechner.html
+Anthropic API,KI & Software,0.25,75,pro Mio Tokens,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/anthropic-api-kosten-rechner.html
+KI-Tools Vergleich,KI & Software,0,230,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/ki-digitales/ki-tools-vergleich.html
+KI-Bildgenerator Vergleich,KI & Software,0,60,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/ki-bildgenerator-vergleich.html
+KI-Coding-Tools Vergleich,KI & Software,0,40,pro Monat,EUR,2026,https://kosten-preise-ratgeber.de/kosten/ki-coding-tools-vergleich.html
